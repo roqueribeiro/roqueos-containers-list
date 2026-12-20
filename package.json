@@ -6,6 +6,7 @@
   "description": "Tooling for the RoqueOS Containers List catalog. The catalog itself is the Apps/ directory; these scripts validate, review, boot and document the manifests.",
   "type": "module",
   "scripts": {
+    "gate": "yarn test:coverage && yarn docs:check && yarn validate && yarn revisao",
     "validate": "node scripts/validate-manifests.mjs",
     "fix": "node scripts/fix-manifests.mjs",
     "fix:dry": "node scripts/fix-manifests.mjs --dry-run --verbose",
